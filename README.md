@@ -1,10 +1,10 @@
-# Muse Toolkit for After Effects
+# S4URABH.FX Toolkit for After Effects
 
 A free, lightweight ScriptUI panel for Adobe After Effects, made for fast
 social-media and motion-design editing. One click for the comp sizes, layer
 fits and reel-safe guides you set up again and again.
 
-Made for Saurabh ([@s4urabh.fx](https://www.instagram.com/s4urabh.fx)) —
+Made by Saurabh ([@s4urabh.fx](https://www.instagram.com/s4urabh.fx)) —
 3D artist and editor. No plugins, no credits, no internet needed: it is a
 single `.jsx` script that runs inside After Effects.
 
